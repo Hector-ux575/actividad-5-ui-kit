@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Rescate y Adopción - Inicio y UI Kit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sistema de Control de Rescate y Adopción</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="reportar.html">Reportar Rescate</a></li>
+          <li><a href="rescates.html">Ver Rescates</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Sección principal del Sistema de Rescate -->
+      <section>
+        <h2>Bienvenido al Sistema de Rescate</h2>
+        <p style="margin-bottom: 1.2rem">
+          Nuestra misión es coordinar y gestionar de manera eficiente el rescate
+          de animales en situaciones vulnerables y procesar su posterior
+          adopción.
+        </p>
+        <a href="reportar.html" class="btn btn-primario">Reportar Emergencia</a>
+        <a href="rescates.html" class="btn btn-secundario"
+          >Consultar Casos Activos</a
+        >
+      </section>
+
+      <!-- Pilares del Proyecto usando Tarjetas (.card) -->
+      <section>
+        <h2>Pilares del Proyecto</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <span class="badge badge-baja">Estándar W3C</span>
+            <h3>Interoperabilidad y Estándares</h3>
+            <p>
+              Diseñado bajo los lineamientos de la W3C para garantizar que el
+              sistema funcione correctamente en cualquier navegador web moderno.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-baja">Inclusivo</span>
+            <h3>Accesibilidad Web</h3>
+            <p>
+              El uso riguroso de etiquetas semánticas asegura que las
+              herramientas de asistencia puedan interpretar el sitio
+              correctamente.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Guía básica de uso de componentes UI -->
+      <section>
+        <h2>Guía de Componentes UI (Design System)</h2>
+        <p style="margin-bottom: 1.5rem">
+          Catálogo de componentes reutilizables creados en
+          <code>style.css</code> para todas las vistas del sistema:
+        </p>
+
+        <!-- 1. Botones -->
+        <h3>1. Botones de Acción (<code>.btn</code>)</h3>
+        <div style="margin: 0.8rem 0 1.8rem 0">
+          <button class="btn btn-primario">Botón Primario (Guardar)</button>
+          <button class="btn btn-secundario">
+            Botón Secundario (Detalles)
+          </button>
+          <button class="btn btn-peligro">
+            Botón Peligro (Cancelar / Eliminar)
+          </button>
+        </div>
+
+        <!-- 2. Alertas / Badges -->
+        <h3>2. Etiquetas de Urgencia y Estado (<code>.badge</code>)</h3>
+        <div style="margin: 0.8rem 0 1.8rem 0">
+          <span class="badge badge-alta">Urgencia Alta</span>
+          <span class="badge badge-media">Urgencia Media</span>
+          <span class="badge badge-baja">Urgencia Baja / Estable</span>
+        </div>
+
+        <!-- 3. Formularios -->
+        <h3>
+          3. Campos de Formulario (<code>.input-control</code> /
+          <code>.select-control</code>)
+        </h3>
+        <form style="margin: 0.8rem 0 1.8rem 0">
+          <div class="form-grupo">
+            <label for="ejemplo-input">Nombre del Reportante o Animal</label>
+            <input
+              type="text"
+              id="ejemplo-input"
+              class="input-control"
+              placeholder="Ej. Toby - Sector Centro"
+            />
+          </div>
+          <div class="form-grupo">
+            <label for="ejemplo-select">Nivel de Urgencia del Caso</label>
+            <select id="ejemplo-select" class="select-control">
+              <option value="alta">Alta - Riesgo vital inmediato</option>
+              <option value="media">Media - Requiere atención pronta</option>
+              <option value="baja">Baja - Seguimiento o adopción</option>
+            </select>
+          </div>
+        </form>
+
+        <!-- 4. Tarjetas de Rescate -->
+        <h3>4. Tarjetas de Caso Animal (<code>.card</code>)</h3>
+        <div class="grid-cards">
+          <article class="card">
+            <span class="badge badge-alta">Urgencia Alta</span>
+            <h3>Caso #012 - Canino Herido</h3>
+            <p>
+              Reportado cerca del parque central. Presenta cojera y
+              deshidratación.
+            </p>
+            <button class="btn btn-primario">Asignar Rescatista</button>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-media">Urgencia Media</span>
+            <h3>Caso #015 - Camada de Gatitos</h3>
+            <p>
+              Tres felinos encontrados en caja de cartón, requieren hogar
+              temporal.
+            </p>
+            <button class="btn btn-secundario">Ver Ubicación</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sistema de Rescate. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
